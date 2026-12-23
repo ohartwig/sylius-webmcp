@@ -1,3 +1,13 @@
+## [1.1.51](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-webmcp/compare/v1.1.50...v1.1.51) (2026-12-23)
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([71b90a2](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-webmcp/commit/71b90a273cfaf73f451e07a73efce8d8d2fb0c72))
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.1 ([2225b6b](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-webmcp/commit/2225b6b9117a1835202857c466fdcd653cbbea6d))
+
 ## [1.1.50](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-webmcp/compare/v1.1.49...v1.1.50) (2026-12-05)
 
 ### :repeat: Chores
